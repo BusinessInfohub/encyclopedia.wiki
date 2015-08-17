@@ -1,0 +1,1 @@
+<h1>Business InfoHub Encyclopedia</h1>
